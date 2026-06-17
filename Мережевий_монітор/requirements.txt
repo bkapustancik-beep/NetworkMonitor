@@ -1,0 +1,7 @@
+customtkinter>=5.2.0
+ping3>=4.0.3
+scapy>=2.5.0; sys_platform != "win32"
+psutil>=5.9.0
+matplotlib>=3.8.0
+Pillow>=10.0.0
+pyinstaller>=6.0.0; extra == "build"
